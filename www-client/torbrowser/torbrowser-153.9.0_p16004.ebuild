@@ -24,9 +24,9 @@ MOZ_PV="${PV/_p*}esr"
 
 # see https://gitlab.torproject.org/tpo/applications/tor-browser-build/-/blob/maint-16.0/projects/firefox/config#L21
 # and https://gitlab.torproject.org/tpo/applications/tor-browser-build/-/blob/maint-16.0/projects/browser/config#L90
-TOR_PV="16.0.3"
+TOR_PV="16.0.4"
 TOR_TAG="${TOR_PV%.*}-1-build2"
-NOSCRIPT_VERSION="13.6.39.1984"
+NOSCRIPT_VERSION="13.6.40.1984"
 
 inherit check-reqs desktop flag-o-matic linux-info llvm-r2 multiprocessing \
 	optfeature pax-utils python-any-r1 rust toolchain-funcs xdg
